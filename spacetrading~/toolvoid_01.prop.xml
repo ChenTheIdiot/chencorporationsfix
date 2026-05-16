@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <float name="spaceTradingAbundance">30</float>
+  <float name="spaceTradingBaseCost">400000</float>
+  <float name="spaceTradingChance">5</float>
+  <key name="spaceTradingType" instanceid="upgrade" />
+  <bool name="spaceTradingAlliesOnly">false</bool>
+  <key name="spaceTradingExchangeFor" instanceid="void_01" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_01" instanceid="#00000002" />
+  </texts>
+  <key name="spaceTradingRequires" instanceid="placevoid_hq" typeid="prop" />
+  <key name="spaceTradingRequiresBadge" instanceid="frequentflyer-4" />
+  <key name="spaceTradingRequiresBadgeOr" instanceid="gopher-2" />
+  <float name="spaceTradingChanceWarrior">0</float>
+  <float name="spaceTradingChanceTrader">0</float>
+  <float name="spaceTradingChanceScientist">0</float>
+  <float name="spaceTradingChanceShaman">0</float>
+  <float name="spaceTradingChanceBard">0</float>
+  <float name="spaceTradingChanceZealot">0</float>
+  <float name="spaceTradingChanceDiplomat">0</float>
+  <float name="spaceTradingChanceEcologist">0</float>
+  <float name="spaceTradingChanceGrob">0</float>
+  <int32 name="spaceTradingRequiresTier">3</int32>
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+  </keys>
+  <float name="spaceTradingCostMultiplierWarrior">0.5</float>
+  <float name="spaceTradingCostMultiplierTrader">0.65</float>
+  <float name="spaceTradingCostMultiplierZealot">0.75</float>
+  <float name="spaceTradingCostMultiplierDiplomat">1</float>
+  <float name="spaceTradingCostMultiplierUserEco">1</float>
+  <float name="spaceTradingCostMultiplierUserMil">1</float>
+  <float name="spaceTradingCostMultiplierUserCul">1</float>
+  <float name="spaceTradingChancePlayerWarrior">100</float>
+  <float name="spaceTradingChancePlayerTrader">100</float>
+  <float name="spaceTradingChancePlayerScientist">100</float>
+  <float name="spaceTradingChancePlayerShaman">100</float>
+  <float name="spaceTradingChancePlayerBard">100</float>
+  <float name="spaceTradingChancePlayerZealot">100</float>
+  <float name="spaceTradingChancePlayerDiplomat">100</float>
+  <float name="spaceTradingChancePlayerEcologist">100</float>
+  <float name="spaceTradingChancePlayerWanderer">100</float>
+  <key name="spaceTradingToolClass" instanceid="combat" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_combat_dumbbomb1" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_toolvoid_01" instanceid="#00000001">Expand Void Corporation</text>
+  </texts>
+</properties>

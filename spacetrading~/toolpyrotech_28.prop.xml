@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_28" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_28" instanceid="#00000001">It is rumoured that the mysterious disappearance of the Djveli Outpost was caused by a massive deadly superweapon. On a totally unrelated note, PyroTech has released the new PyroBliterator that can theoretically wipe out all life on a planet.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_27" typeid="prop" />
+</properties>

@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Fame Indicator</string16>
+  <key name="parent" groupid="spacetools~" instanceid="pyrotechfametemplate" typeid="prop" />
+</properties>

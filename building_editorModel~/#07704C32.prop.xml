@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="building_editorModel~" instanceid="template" typeid="prop" />
+  <float name="modelBoundingRadius">21.0710487</float>
+  <bboxes name="modelBoundingBox">
+    <bbox>
+      <min>-9.854931, -12.18509, -0.527995</min>
+      <max>10.36841, 14.57685, 20.10113</max>
+    </bbox>
+  </bboxes>
+  <key name="modelMeshLOD0" groupid="building_editorModel~" instanceid="#07704C32" typeid="gmdl" />
+  <key name="modelMeshLOD1" groupid="buildingModels_LOD1~" instanceid="#07704C32" typeid="gmdl" />
+  <key name="modelMeshLOD2" groupid="buildingModels_LOD2~" instanceid="#07704C32" typeid="gmdl" />
+  <key name="modelMeshLOD3" groupid="buildingModels_LOD3~" instanceid="#07704C32" typeid="gmdl" />
+  <key name="#00F9EFC1" groupid="buildingModelsHi~" instanceid="#07704C32" typeid="gmdl" />
+  <float name="obstacleBaseCollisionRadius">31.7595158</float>
+  <float name="obstacleCanopyCollisionRadius">31.7595158</float>
+  <float name="obstacleCollisionHeight">19.86738</float>
+  <bool name="modelBakeComplete">true</bool>
+  <bool name="#03704E56">true</bool>
+  <string16 name="modelName">name</string16>
+  <float name="soundPriority">1</float>
+  <transforms name="modelDoorTransforms">
+    <transform flags="0x06000300" pos="-1.804372,8.445937,11.25853" vx="0.246056,0,0" vy="-6.397578E-07,-1,0" vz="1,-6.397578E-07,0" />
+    <transform flags="0x06000300" pos="0.17096,11.16193,13.08648" vx="0.246056,0,0" vy="1,-1.066802E-06,0" vz="1.066802E-06,1,0" />
+    <transform flags="0x06000300" pos="2.077655,8.483893,7.56508" vx="0.246056,0,0" vy="1.267591E-06,1,0" vz="-1,1.267591E-06,0" />
+    <transform flags="0x06000300" pos="0.148422,7.820309,17.71939" vx="0.246056,0,0" vy="1,-1.408334E-07,0" vz="1.408334E-07,1,0" />
+  </transforms>
+  <vector3s name="modelAimPoints">
+    <vector3>
+      <x>0.122858</x>
+      <y>-2.49661</y>
+      <z>0.870953</z>
+    </vector3>
+    <vector3>
+      <x>0.146782</x>
+      <y>-2.496608</y>
+      <z>6.708076</z>
+    </vector3>
+  </vector3s>
+  <uint32 name="modelLocomotionHint">0</uint32>
+  <int32s name="modelMeshAnimSharing">
+    <int32>0</int32>
+    <int32>0</int32>
+    <int32>-1</int32>
+    <int32>-1</int32>
+    <int32>0</int32>
+    <int32>0</int32>
+  </int32s>
+  <bool name="modelPrebakedAssembledContent">true</bool>
+  <int32 name="#07FF150B">0</int32>
+  <int32 name="#098E3BE5">60</int32>
+  <int32 name="#AFB4CDA4">7</int32>
+</properties>

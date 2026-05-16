@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_09" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_09" instanceid="#00000001">The new PyroMissile, superior to the prototypes in both fire rate and damage, has been released earlier this week amidst disappointing reviews of the prototype.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_08" typeid="prop" />
+</properties>

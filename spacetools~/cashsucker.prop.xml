@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Laser</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <key name="toolMuzzleEffectID" instanceid="SG_ufo_creature_edit_muzzle" />
+  <bool name="toolIsHoming">true</bool>
+  <float name="spaceToolDetectableRange">15</float>
+  <float name="toolRelationshipDelta">-0.2</float>
+  <bool name="spaceToolDisableOnHomeworld">false</bool>
+  <bool name="spaceToolDisableOnSaveGames">true</bool>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_cashsucker" instanceid="#00000002">All your money are belong to us.</text>
+  </texts>
+  <float name="spaceToolEnergyCost">0.25</float>
+  <int32s name="toolTargetFlags">
+    <int32>767988009</int32>
+  </int32s>
+  <texts name="toolTargetFlagsFailMessage">
+    <text tableid="spacegame_tools" instanceid="#7DF2ECCF">You must choose a valid target to use this tool.</text>
+  </texts>
+  <bool name="spaceToolShowCollectedOrUnlockedText">false</bool>
+  <int32 name="spaceToolUseCost">-100</int32>
+  <key name="spaceToolContext" instanceid="planet" />
+  <key name="toolBeamEffectID" instanceid="#0429CB0A" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_combat_laser1" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_cashsucker" instanceid="#00000001">Cash Magnet 5000</text>
+  </texts>
+  <float name="spaceToolMaxRange">100</float>
+  <key name="toolHitGroundEffectID" instanceid="SG_ufo_creature_edit_muzzle" />
+  <key name="toolHitWaterEffectID" instanceid="SG_ufo_creature_edit_muzzle" />
+  <key name="toolHitCombatantEffectID" instanceid="SG_ufo_creature_edit_muzzle" />
+  <bool name="toolHitOrientsToTerrain">true</bool>
+  <float name="spaceToolMinDamage">1</float>
+  <float name="spaceToolMaxDamage">1</float>
+  <key name="spaceToolType" instanceid="weapon" />
+  <float name="spaceToolAutoFireRate">0.1</float>
+  <float name="spaceToolDamageArea">0.5</float>
+  <key name="spaceToolPanelKey" instanceid="CombatAbilityPanel" />
+  <key name="spaceToolStrategy" instanceid="DefaultBeam" />
+  <int32 name="spaceToolBuyCost">500</int32>
+</properties>

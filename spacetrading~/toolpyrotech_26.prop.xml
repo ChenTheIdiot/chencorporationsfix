@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_26" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_26" instanceid="#00000001">Intelligence reveals that the Yugruk have discovered that PyroTech is supplying weapons to their mortal enemies. Now, the Yugruk are aggressively trying to destroy all traces of PyroTech from the galaxy.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_25" typeid="prop" />
+</properties>

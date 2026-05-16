@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <keys name="feedListItemKeyList">
+    <key instanceid="rare-corp01" />
+    <key instanceid="rare-corp02" />
+    <key instanceid="rare-corp03" />
+    <key instanceid="rare-corp04" />
+    <key instanceid="rare-corp05" />
+    <key instanceid="rare-corp06" />
+    <key instanceid="rare-corp07" />
+    <key instanceid="rare-corp08" />
+    <key instanceid="rare-corp09" />
+    <key instanceid="rare-corp10" />
+  </keys>
+  <key name="feedListItemType" instanceid="FeedItemMessage" />
+  <texts name="feedListItemName">
+    <text tableid="auto_assetbrowserfeeditems_abductedcorporations" instanceid="#00000001">Abducted Corporations</text>
+  </texts>
+</properties>

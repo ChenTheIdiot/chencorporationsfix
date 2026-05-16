@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolrival_cryogen_nor" typeid="prop" />
+  <float name="spaceTradingBaseCost">1000000</float>
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_06" typeid="prop" />
+  <key name="spaceTradingRequires" instanceid="pyrotech_03" typeid="prop" />
+</properties>

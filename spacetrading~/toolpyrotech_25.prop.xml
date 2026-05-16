@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_25" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_25" instanceid="#00000001">The PyroTech facilities are on high alert. "Accidents" have happened to most of the senior management team and several staff have died from a mysterious explosion.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_24" typeid="prop" />
+</properties>

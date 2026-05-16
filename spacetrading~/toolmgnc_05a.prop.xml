@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_05a" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_05a" instanceid="#00000001">The company now has reporters stationed on ten different planets.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_04a" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_factory1" typeid="prop" />
+    <key instanceid="mgnc_06req" typeid="prop" />
+  </keys>
+</properties>

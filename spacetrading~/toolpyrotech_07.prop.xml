@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_07" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_07" instanceid="#00000001">The company has learnt from its mistakes and announced its next product, the PyroMissile. This device boasts the ability to lock onto any spaceship or turret in addition to being shot at the ground.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_06" typeid="prop" />
+</properties>

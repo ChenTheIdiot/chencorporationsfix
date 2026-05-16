@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_06" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_06a" instanceid="#00000001" />
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_06req" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_shop1" typeid="prop" />
+  </keys>
+</properties>

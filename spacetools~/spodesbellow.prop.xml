@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Pulse (Weak)</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <float name="toolProjectileSpeed">450</float>
+  <key name="toolProjectileEffectID" instanceid="SG_colonytool_uberturret" />
+  <key name="toolMuzzleEffectID" instanceid="SG_pulse_lvl_1_weapon_muzzle" />
+  <float name="toolProjectileExplosionExpansionRate">200</float>
+  <float name="toolProjectileTimeOut">5</float>
+  <bool name="toolIsHoming">false</bool>
+  <float name="spaceToolDetectableRange">25</float>
+  <float name="toolRelationshipDelta">-0.1</float>
+  <bool name="spaceToolDisableOnHomeworld">false</bool>
+  <bool name="spaceToolDisableOnSaveGames">true</bool>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_spodesbellow" instanceid="#00000002">For missionaries that like to yell at stuff.</text>
+  </texts>
+  <float name="spaceToolEnergyCost">0.5</float>
+  <texts name="spaceToolLockedDescription">
+    <text tableid="spacegame_tools" instanceid="#A0BB7099">Requires ~commodity_requirements~</text>
+  </texts>
+  <int32s name="toolTargetFlags">
+    <int32>767988009</int32>
+    <int32>-1589986145</int32>
+    <int32>1198168263</int32>
+    <int32>2025709351</int32>
+    <int32>-1620200685</int32>
+    <int32>-406180464</int32>
+    <int32>-955205911</int32>
+    <int32>-1685158353</int32>
+    <int32>1274083930</int32>
+  </int32s>
+  <texts name="toolTargetFlagsFailMessage">
+    <text tableid="spacegame_tools" instanceid="#FDD8CC2A">You must choose a valid ground target to use this tool.</text>
+  </texts>
+  <bool name="toolCanPlayerLockOn">false</bool>
+  <int32 name="spaceToolUseCost">0</int32>
+  <key name="spaceToolContext" instanceid="planet" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_combat_pulse" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_spodesbellow" instanceid="#00000001">Spode's Bellow</text>
+  </texts>
+  <float name="spaceToolMaxRange">1500</float>
+  <key name="toolHitGroundEffectID" instanceid="CG_nuke_explosion_center" />
+  <key name="toolHitWaterEffectID" instanceid="CG_nuke_explosion_center" />
+  <key name="toolHitCombatantEffectID" instanceid="CG_nuke_explosion_center" />
+  <float name="spaceToolMinDamage">300</float>
+  <float name="spaceToolMaxDamage">400</float>
+  <float name="spaceToolRechargeRate">7</float>
+  <key name="spaceToolType" instanceid="weapon" />
+  <float name="spaceToolAutoFireRate">7</float>
+  <float name="spaceToolDamageArea">120</float>
+  <key name="spaceToolPanelKey" instanceid="CombatAbilityPanel" />
+  <key name="spaceToolStrategy" instanceid="DefaultProjectile" />
+  <int32 name="spaceToolBuyCost">500</int32>
+</properties>

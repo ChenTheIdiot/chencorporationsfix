@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Interstellar Drive 6</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <float name="spaceToolDetectableRange">50</float>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_interstellardrive_upgrade5" instanceid="#00000002">Originally engineered by the Void corporation, the BOOM drive dramatically increases the spaceship's travel and SETI range.</text>
+  </texts>
+  <texts name="spaceToolLockedDescription">
+    <text tableid="spacegame_tools" instanceid="#A0BB7099">Requires ~commodity_requirements~</text>
+  </texts>
+  <key name="spaceToolContext" instanceid="passive" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_main_interstellardrive5" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_interstellardrive_upgrade5" instanceid="#00000001">BOOM drive</text>
+  </texts>
+  <float name="spaceToolMaxRange">50</float>
+  <key name="spaceToolType" instanceid="other" />
+  <key name="spaceToolUpgradeFile" instanceid="interstellardrive_upgrade4" typeid="prop" />
+  <int32 name="spaceToolBuyCost">2000</int32>
+</properties>

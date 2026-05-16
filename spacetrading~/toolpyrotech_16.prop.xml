@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_16" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_16" instanceid="#00000001">The much-anticipated PyroThrower has been released. Despite the PyroThrower's lmited range, the power contained within its flames makes such a weapon formidable in close-range combat.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_15" typeid="prop" />
+</properties>

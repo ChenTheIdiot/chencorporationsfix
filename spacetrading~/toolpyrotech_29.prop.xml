@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_29" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_29" instanceid="#00000001">With the release of the PyroBliterator, the company has overtaken Missile Shack as the most successful weapons manufacturing company of all time.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_28" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placepyrotech_shop" typeid="prop" />
+    <key instanceid="placepyrotech_factory" typeid="prop" />
+  </keys>
+</properties>

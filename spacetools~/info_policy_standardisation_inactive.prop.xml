@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Blank status bar</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_info_policy_standardisation_inactive" instanceid="#00000003">~blank text~</text>
+  </texts>
+  <texts name="spaceToolLockedDescription">
+    <text tableid="auto_spacetools~_info_policy_standardisation_inactive" instanceid="#00000001">~blank text~</text>
+  </texts>
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="policy_standardisation_inactive" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_info_policy_standardisation_inactive" instanceid="#00000002">Standardisation Policy</text>
+  </texts>
+</properties>

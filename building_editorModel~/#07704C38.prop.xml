@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="building_editorModel~" instanceid="template" typeid="prop" />
+  <float name="modelBoundingRadius">33.2587967</float>
+  <bboxes name="modelBoundingBox">
+    <bbox>
+      <min>-10.12366, -9.62089, -0.52803</min>
+      <max>10.09968, 11.80693, 32.67512</max>
+    </bbox>
+  </bboxes>
+  <key name="modelMeshLOD0" groupid="building_editorModel~" instanceid="#07704C38" typeid="gmdl" />
+  <key name="modelMeshLOD1" groupid="buildingModels_LOD1~" instanceid="#07704C38" typeid="gmdl" />
+  <key name="modelMeshLOD2" groupid="buildingModels_LOD2~" instanceid="#07704C38" typeid="gmdl" />
+  <key name="modelMeshLOD3" groupid="buildingModels_LOD3~" instanceid="#07704C38" typeid="gmdl" />
+  <key name="#00F9EFC1" groupid="buildingModelsHi~" instanceid="#07704C38" typeid="gmdl" />
+  <float name="obstacleBaseCollisionRadius">36.38444</float>
+  <float name="obstacleCanopyCollisionRadius">36.38444</float>
+  <float name="obstacleCollisionHeight">32.2823753</float>
+  <bool name="modelBakeComplete">true</bool>
+  <bool name="#03704E56">true</bool>
+  <string16 name="modelName">name</string16>
+  <float name="soundPriority">1</float>
+  <vector3s name="modelAimPoints">
+    <vector3>
+      <x>-0.009471</x>
+      <y>2.733127</y>
+      <z>0.870919</z>
+    </vector3>
+    <vector3>
+      <x>0.014454</x>
+      <y>2.733128</y>
+      <z>6.63015</z>
+    </vector3>
+  </vector3s>
+  <uint32 name="modelLocomotionHint">0</uint32>
+  <int32s name="modelMeshAnimSharing">
+    <int32>0</int32>
+    <int32>0</int32>
+    <int32>-1</int32>
+    <int32>-1</int32>
+    <int32>0</int32>
+    <int32>0</int32>
+  </int32s>
+  <bool name="modelPrebakedAssembledContent">true</bool>
+  <int32 name="#07FF150B">0</int32>
+  <int32 name="#098E3BE5">51</int32>
+  <int32 name="#AFB4CDA4">7</int32>
+</properties>

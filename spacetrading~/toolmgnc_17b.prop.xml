@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">80000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_17b" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_17b" instanceid="#00000001">An MGNC operative was caught trying to loot the ~player_creature_name~ armory!</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_01" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="mgnc_18req" typeid="prop" />
+  </keys>
+</properties>

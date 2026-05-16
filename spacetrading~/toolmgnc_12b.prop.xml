@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">1000000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_12b" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_12b" instanceid="#00000001">MGNC assassins have been thwarted by Jarzo counterintellignece agents!</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_11b" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="mgnc_13req" typeid="prop" />
+  </keys>
+</properties>

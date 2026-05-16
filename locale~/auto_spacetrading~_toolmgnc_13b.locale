@@ -1,0 +1,3 @@
+# This file generated from spacetrading~/toolmgnc_13b.prop.xml by SporeMaster.
+0x00000001 MGNC: Cause Power Failure
+0x00000002 This will cause MGNC to cut off the electricity supply to a city.

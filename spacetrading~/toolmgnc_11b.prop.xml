@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">50000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_11b" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_11b" instanceid="#00000002">Assasinating the Emporor of the Jarzo Empire will create publicity for MGNC and reduce maintenance costs.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_10" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_shop2" typeid="prop" />
+    <key instanceid="mgnc_11a" typeid="prop" />
+    <key instanceid="mgnc_12a" typeid="prop" />
+  </keys>
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_11b" instanceid="#00000001">MGNC: Assassinate Jarzo Emporor</text>
+  </texts>
+</properties>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="void_25" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_25" instanceid="#00000001">Void has unveiled its new matter transporter, a device for transporting cargo up to a distance of 50pc! Warning: improper use of this device could result in nearby ~player_creature_name~s turning into some sort of mushy paste.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_24" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_factory" typeid="prop" />
+  </keys>
+</properties>

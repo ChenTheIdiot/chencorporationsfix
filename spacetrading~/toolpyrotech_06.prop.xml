@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_06" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_06" instanceid="#00000001">Although sales of the PyroDuster are not as high as expected, the product is still selling well. Critics of the weapon dislike the weapons's inability to fire forward or lock onto enemy spacecraft.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_05" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placepyrotech_shop" typeid="prop" />
+    <key instanceid="placepyrotech_factory" typeid="prop" />
+  </keys>
+</properties>

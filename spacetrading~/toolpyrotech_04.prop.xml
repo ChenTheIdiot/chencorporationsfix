@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_04" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_04" instanceid="#00000001">The legal battle between PyroLaser and warrior races stocking the Pyrolaser at discount prices has ended. The empires have been ordered to pay $100,000 in compensation, which will be used to research even more outlandish weapons systems.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_03" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placepyrotech_shop" typeid="prop" />
+    <key instanceid="placepyrotech_factory" typeid="prop" />
+  </keys>
+</properties>

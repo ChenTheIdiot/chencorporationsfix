@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="void_02b" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_02b" instanceid="#00000001">Interstellar travel rates have increased back to normal, and Void is now starting to earn a sizeable market share. The main competitor, Gopher Delivery Services, is run by an industrious race of bureaucrats.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_01" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+    <key instanceid="void_02a" typeid="prop" />
+    <key instanceid="void_03a" typeid="prop" />
+    <key instanceid="placevoid_factory" typeid="prop" />
+  </keys>
+  <float name="spaceTradingChancePlayerWarrior">100</float>
+  <float name="spaceTradingChancePlayerTrader">100</float>
+  <float name="spaceTradingChancePlayerScientist">100</float>
+  <float name="spaceTradingChancePlayerShaman">0</float>
+  <float name="spaceTradingChancePlayerBard">100</float>
+  <float name="spaceTradingChancePlayerZealot">100</float>
+  <float name="spaceTradingChancePlayerDiplomat">100</float>
+  <float name="spaceTradingChancePlayerEcologist">100</float>
+  <float name="spaceTradingChancePlayerWanderer">100</float>
+</properties>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="void_21" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_21" instanceid="#00000001">Customers have requested that Void make a copy of the stargate that enables teleportation to anywhere else in the galaxy. Void engineers are working on this proposal.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_20" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+  </keys>
+</properties>

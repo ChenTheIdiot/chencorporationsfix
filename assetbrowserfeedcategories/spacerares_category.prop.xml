@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="assetbrowserfeedcategories" instanceid="template" typeid="prop" />
+  <keys name="feedListItems">
+    <key instanceid="spacerares_bardScroll" />
+    <key instanceid="spacerares_diplomatScroll" />
+    <key instanceid="spacerares_ecologistScroll" />
+    <key instanceid="spacerares_fossil" />
+    <key instanceid="spacerares_galacticObject" />
+    <key instanceid="spacerares_geode" />
+    <key instanceid="spacerares_jewel" />
+    <key instanceid="spacerares_relic" />
+    <key instanceid="spacerares_scientistScroll" />
+    <key instanceid="spacerares_shamanScroll" />
+    <key instanceid="spacerares_statue" />
+    <key instanceid="spacerares_storybook" />
+    <key instanceid="spacerares_traderScroll" />
+    <key instanceid="spacerares_warriorScroll" />
+    <key instanceid="spacerares_zealotScroll" />
+    <key instanceid="#56624A99" />
+    <key instanceid="abductedcorporations" />
+  </keys>
+  <texts name="feedListCategoryName">
+    <text tableid="ui_space" instanceid="#06038566">Artifacts</text>
+  </texts>
+</properties>

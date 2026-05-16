@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="void_26" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_26" instanceid="#00000001">A former employee is suing Void because the new matter transporter turned him into an unidentifiable squelchy blob. Officials have pointed out that he was, in fact, equally as much of a wet ball of slime as before.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_25" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+  </keys>
+</properties>

@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Place Bio Protector</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <float name="toolProjectileSpeed">150</float>
+  <int32 name="spaceToolAmmoUsedPerShot">1</int32>
+  <int32 name="spaceToolMaxAmmoCount">99</int32>
+  <key name="toolProjectileEffectID" instanceid="#23D7D504" />
+  <key name="toolMuzzleEffectID" instanceid="#448D5F72" />
+  <float name="toolProjectileExplosionExpansionRate">5000</float>
+  <float name="toolProjectileTimeOut">150</float>
+  <bool name="toolDeselectsAfterUse">true</bool>
+  <bool name="spaceToolDisableOnHomeworld">false</bool>
+  <bool name="spaceToolDisableOnSaveGames">true</bool>
+  <bool name="spaceToolDisableOn201Ruins">true</bool>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_placepyrotech_shop" instanceid="#00000002">From your friends at Economic Extraction.</text>
+  </texts>
+  <key name="toolPlacedModelKey" instanceid="pyrotech_shop" />
+  <bool name="toolDoActionPostEffect">true</bool>
+  <bool name="toolOnlyOnPlayerColonies">true</bool>
+  <texts name="spaceToolLockedDescription">
+    <text tableid="spacegame_tools" instanceid="#A0BB7099">Requires ~commodity_requirements~</text>
+  </texts>
+  <int32s name="toolTargetFlags">
+    <int32>-1685158353</int32>
+  </int32s>
+  <texts name="toolTargetFlagsFailMessage">
+    <text tableid="spacegame_tools" instanceid="#FDD8CC2A">You must choose a valid ground target to use this tool.</text>
+  </texts>
+  <bool name="toolPreventsPlanetExit">true</bool>
+  <bool name="toolProjectilePassThrough">true</bool>
+  <bool name="#06DF688D">true</bool>
+  <key name="spaceToolContext" instanceid="planet" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_main_bioprotector" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_placepyrotech_shop" instanceid="#00000001">PyroTech Weapons Manufacturing</text>
+  </texts>
+  <float name="spaceToolMaxRange">300</float>
+  <key name="toolHitGroundEffectID" instanceid="SG_colonytool_place_bioprotector" />
+  <key name="toolHitWaterEffectID" instanceid="SG_colonytool_place_bioprotector" />
+  <bool name="toolHitOrientsToTerrain">true</bool>
+  <float name="spaceToolRechargeRate">10</float>
+  <key name="spaceToolType" instanceid="special" />
+  <key name="spaceToolPanelKey" instanceid="ColonizeAbilityPanel" />
+  <key name="spaceToolStrategy" instanceid="placeObject" />
+  <int32 name="spaceToolBuyCost">1000</int32>
+  <bool name="spaceToolUsesAmmo">true</bool>
+  <int32 name="spaceToolInitialAmmoCount">5</int32>
+</properties>

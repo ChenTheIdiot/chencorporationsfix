@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingType" instanceid="upgrade" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_10" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_10" instanceid="#00000001">Sales have stagnated over the past month, but the company has a lot of spare money. While senior management is desperate to use it to give themselves outrageously large bonuses, others desire to buy out another company with the spare cash.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_09" typeid="prop" />
+</properties>

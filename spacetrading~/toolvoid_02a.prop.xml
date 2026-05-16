@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="void_02a" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_02a" instanceid="#00000001">A lab technician at the Void Headqurters has, in her spare time, dismantled a copy of the return ticket. She has presented her findings to the Research and Development team, who are now applying the technology to other uses.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_01" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+    <key instanceid="void_2b" typeid="prop" />
+    <key instanceid="void_3b" typeid="prop" />
+    <key instanceid="placevoid_factory" typeid="prop" />
+  </keys>
+  <float name="spaceTradingChancePlayerWarrior">0</float>
+  <float name="spaceTradingChancePlayerTrader">0</float>
+  <float name="spaceTradingChancePlayerScientist">0</float>
+  <float name="spaceTradingChancePlayerShaman">100</float>
+  <float name="spaceTradingChancePlayerBard">0</float>
+  <float name="spaceTradingChancePlayerZealot">0</float>
+  <float name="spaceTradingChancePlayerDiplomat">0</float>
+  <float name="spaceTradingChancePlayerEcologist">0</float>
+  <float name="spaceTradingChancePlayerWanderer">0</float>
+</properties>

@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="testmodels~" instanceid="DefaultTemplate" typeid="prop" />
+  <bboxes name="modelBoundingBox">
+    <bbox>
+      <min>-1, -1, 0</min>
+      <max>1, 1, 1.2</max>
+    </bbox>
+  </bboxes>
+  <key name="modelMeshLOD0" groupid="building_editorModel~" instanceid="#078FEAEC" typeid="gmdl" />
+  <vector3 name="modelOffset">
+    <x>0</x>
+    <y>0</y>
+    <z>0</z>
+  </vector3>
+  <float name="modelScale">2</float>
+  <keys name="modelEffect">
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#3CA9372F" />
+    <key instanceid="#21376D17" />
+  </keys>
+  <transforms name="modelEffectTransforms">
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,0" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,20" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,40" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,60" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,80" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,-500" vx="0.01,0,0" vy="0.01,0,0" vz="0,0.01,0" />
+  </transforms>
+  <float name="modelEffectRange">200</float>
+  <floats name="modelLODDistances">
+    <float>2000</float>
+  </floats>
+  <vector3 name="modelLevelParams">
+    <x>100</x>
+    <y>0</y>
+    <z>1</z>
+  </vector3>
+</properties>

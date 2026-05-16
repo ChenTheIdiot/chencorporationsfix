@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <float name="spaceTradingAbundance">30</float>
+  <float name="spaceTradingBaseCost">500000</float>
+  <float name="spaceTradingChance">5</float>
+  <key name="spaceTradingType" instanceid="upgrade" />
+  <bool name="spaceTradingAlliesOnly">false</bool>
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_06" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolrival_cryogen_nor" instanceid="#00000002">Buying out the company will increase the fame of PyroTech. Any tools that would have been created at lower fame ratings can still be purchased.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_08" typeid="prop" />
+  <key name="spaceTradingRequiresBadge" instanceid="warmonger-1" />
+  <key name="spaceTradingRequiresBadgeOr" instanceid="colonist-2" />
+  <float name="spaceTradingChanceWarrior">100</float>
+  <float name="spaceTradingChanceTrader">10</float>
+  <float name="spaceTradingChanceScientist">10</float>
+  <float name="spaceTradingChanceShaman">10</float>
+  <float name="spaceTradingChanceBard">10</float>
+  <float name="spaceTradingChanceZealot">50</float>
+  <float name="spaceTradingChanceDiplomat">0</float>
+  <float name="spaceTradingChanceEcologist">0</float>
+  <float name="spaceTradingChanceGrob">0</float>
+  <int32 name="spaceTradingRequiresTier">3</int32>
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="pyrotech_01" typeid="prop" />
+    <key instanceid="pyrotech_02" typeid="prop" />
+    <key instanceid="pyrotech_03" typeid="prop" />
+    <key instanceid="pyrotech_04" typeid="prop" />
+    <key instanceid="pyrotech_05" typeid="prop" />
+    <key instanceid="pyrotech_06" typeid="prop" />
+    <key instanceid="pyrotech_07" typeid="prop" />
+    <key instanceid="pyrotech_08" typeid="prop" />
+    <key instanceid="pyrotech_09" typeid="prop" />
+    <key instanceid="pyrotech_10" typeid="prop" />
+    <key instanceid="rival_cryogen" typeid="prop" />
+  </keys>
+  <float name="spaceTradingCostMultiplierWarrior">0.5</float>
+  <float name="spaceTradingCostMultiplierTrader">0.65</float>
+  <float name="spaceTradingCostMultiplierZealot">0.75</float>
+  <float name="spaceTradingCostMultiplierDiplomat">1</float>
+  <float name="spaceTradingCostMultiplierUserEco">1</float>
+  <float name="spaceTradingCostMultiplierUserMil">1</float>
+  <float name="spaceTradingCostMultiplierUserCul">1</float>
+  <float name="spaceTradingChancePlayerWarrior">0</float>
+  <float name="spaceTradingChancePlayerTrader">0</float>
+  <float name="spaceTradingChancePlayerScientist">0</float>
+  <float name="spaceTradingChancePlayerShaman">0</float>
+  <float name="spaceTradingChancePlayerBard">0</float>
+  <float name="spaceTradingChancePlayerZealot">0</float>
+  <float name="spaceTradingChancePlayerDiplomat">0</float>
+  <float name="spaceTradingChancePlayerEcologist">0</float>
+  <float name="spaceTradingChancePlayerWanderer">0</float>
+  <key name="spaceTradingToolClass" instanceid="combat" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_combat_dumbbomb1" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_toolrival_cryogen_nor" instanceid="#00000001">Buy out Cryogen</text>
+  </texts>
+</properties>

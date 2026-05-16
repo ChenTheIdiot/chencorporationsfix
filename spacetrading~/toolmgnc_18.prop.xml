@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">250000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_18" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_18" instanceid="#00000001">Rival corporations generally refuse to sell out to MGNC. However, the remaining companies consist of a mixture of local news reporters and the Grox news service.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_18req" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_shop2" typeid="prop" />
+  </keys>
+</properties>

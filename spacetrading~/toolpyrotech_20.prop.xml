@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_20" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_20" instanceid="#00000001">Our company has accumulated enough money to buy out the competition. Buying out another company will surely unlock new technologies to create even more deadly instruments of destruction.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_19" typeid="prop" />
+</properties>

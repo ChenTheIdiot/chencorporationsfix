@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <keys name="feedListItemKeyList">
+    <key instanceid="info_blankbar" />
+    <key instanceid="void_01" />
+    <key instanceid="void_05" />
+    <key instanceid="void_13" />
+    <key instanceid="void_23" />
+    <key instanceid="void_29" />
+    <key instanceid="info_heading_pyrotech" />
+    <key instanceid="newline" />
+    <key instanceid="info_fame" />
+    <key instanceid="newline" />
+    <key instanceid="info_tools" />
+    <key instanceid="stargate" />
+    <key instanceid="interstellardrive_upgrade5" />
+    <key instanceid="newline" />
+  </keys>
+  <key name="feedListItemType" instanceid="FeedItemMessage" />
+  <texts name="feedListItemName">
+    <text tableid="auto_assetbrowserfeeditems_void" instanceid="#00000001">Void</text>
+  </texts>
+</properties>

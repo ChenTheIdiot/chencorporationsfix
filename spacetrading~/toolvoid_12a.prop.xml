@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="void_12" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_12a" instanceid="#00000001">With more and more customers choosing Void as their primary intergalactic travel agency. However, Void has not given up on transporting cargo for industrial purposes.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_11" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+  </keys>
+  <float name="spaceTradingChancePlayerWarrior">100</float>
+  <float name="spaceTradingChancePlayerTrader">100</float>
+  <float name="spaceTradingChancePlayerScientist">100</float>
+  <float name="spaceTradingChancePlayerShaman">100</float>
+  <float name="spaceTradingChancePlayerBard">0</float>
+  <float name="spaceTradingChancePlayerZealot">100</float>
+  <float name="spaceTradingChancePlayerDiplomat">100</float>
+  <float name="spaceTradingChancePlayerEcologist">100</float>
+  <float name="spaceTradingChancePlayerWanderer">100</float>
+</properties>

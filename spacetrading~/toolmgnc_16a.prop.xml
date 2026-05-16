@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">300000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_16a" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_16a" instanceid="#00000001">The company has hired a creative director to think of as many ways as possible to generate new stories.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_15" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_shop2" typeid="prop" />
+    <key instanceid="mgnc_16b" typeid="prop" />
+    <key instanceid="mgnc_17b" typeid="prop" />
+  </keys>
+</properties>

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">600000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_05b" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolrival_newsicorp_nor" instanceid="#00000002">Buying out Newsicorp will increase the fame of MGNC.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_03" typeid="prop" />
+  <float name="spaceTradingChanceWarrior">0</float>
+  <float name="spaceTradingChanceTrader">100</float>
+  <float name="spaceTradingChanceScientist">100</float>
+  <float name="spaceTradingChanceShaman">0</float>
+  <float name="spaceTradingChanceBard">0</float>
+  <float name="spaceTradingChanceZealot">0</float>
+  <float name="spaceTradingChanceDiplomat">100</float>
+  <float name="spaceTradingChanceEcologist">0</float>
+  <float name="spaceTradingChanceGrob">0</float>
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="mgnc_01" typeid="prop" />
+    <key instanceid="mgnc_02" typeid="prop" />
+    <key instanceid="mgnc_03" typeid="prop" />
+    <key instanceid="mgnc_04a" typeid="prop" />
+    <key instanceid="mgnc_04b" typeid="prop" />
+    <key instanceid="mgnc_05a" typeid="prop" />
+    <key instanceid="mgnc_05b" typeid="prop" />
+    <key instanceid="mgnc_06req" typeid="prop" />
+    <key instanceid="mgnc_06" typeid="prop" />
+    <key instanceid="mgnc_07" typeid="prop" />
+    <key instanceid="mgnc_08" typeid="prop" />
+    <key instanceid="mgnc_09" typeid="prop" />
+  </keys>
+  <float name="spaceTradingChancePlayerWarrior">0</float>
+  <float name="spaceTradingChancePlayerTrader">0</float>
+  <float name="spaceTradingChancePlayerScientist">0</float>
+  <float name="spaceTradingChancePlayerShaman">0</float>
+  <float name="spaceTradingChancePlayerBard">0</float>
+  <float name="spaceTradingChancePlayerZealot">0</float>
+  <float name="spaceTradingChancePlayerDiplomat">0</float>
+  <float name="spaceTradingChancePlayerEcologist">0</float>
+  <float name="spaceTradingChancePlayerWanderer">0</float>
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_toolrival_newsicorp_nor" instanceid="#00000001">Buy Out Newsicorp</text>
+  </texts>
+</properties>

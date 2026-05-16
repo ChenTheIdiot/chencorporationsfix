@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_12" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_12" instanceid="#00000001">Research efforts have paid off! The PyroBomb is reckoned to be the most explosive non anti-matter weapon in the galaxy. It is expected to be an even greater success than the PyroLaser.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_11" typeid="prop" />
+</properties>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Background</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <bool name="spaceToolHide">true</bool>
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="blank" typeid="png" />
+</properties>

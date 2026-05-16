@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_14" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_14a" instanceid="#00000001">The company is running out of "volunteers" to test their products. Pyrotech has decided to sell some of its weapons to warmongering empires.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_13" typeid="prop" />
+  <float name="spaceTradingChancePlayerShaman">0</float>
+</properties>

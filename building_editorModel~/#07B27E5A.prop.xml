@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="building_editorModel~" instanceid="template" typeid="prop" />
+  <float name="modelBoundingRadius">17.049</float>
+  <bboxes name="modelBoundingBox">
+    <bbox>
+      <min>-10.41009, -13.26535, -0.001544</min>
+      <max>11.11488, 13.04238, 16.16848</max>
+    </bbox>
+  </bboxes>
+  <key name="modelMeshLOD0" groupid="building_editorModel~" instanceid="#07B27E5A" typeid="gmdl" />
+  <key name="modelMeshLOD1" groupid="buildingModels_LOD1~" instanceid="#07B27E5A" typeid="gmdl" />
+  <key name="modelMeshLOD2" groupid="buildingModels_LOD2~" instanceid="#07B27E5A" typeid="gmdl" />
+  <key name="modelMeshLOD3" groupid="buildingModels_LOD3~" instanceid="#07B27E5A" typeid="gmdl" />
+  <key name="#00F9EFC1" groupid="buildingModelsHi~" instanceid="#07B27E5A" typeid="gmdl" />
+  <float name="obstacleBaseCollisionRadius">27.0836754</float>
+  <float name="obstacleCanopyCollisionRadius">27.0836754</float>
+  <float name="obstacleCollisionHeight">16.1684761</float>
+  <keys name="modelEffect">
+    <key instanceid="#4CF6A194" />
+  </keys>
+  <transforms name="modelEffectTransforms">
+    <transform flags="0x06000300" pos="-3.448179,-6.780583,1.966266" vx="0.5,0.1180282,-0.9911075" vy="0.3319155,0.0976925,0.9382368" vz="-0.935896,-0.09034444,0.3404944" />
+  </transforms>
+  <bool name="modelBakeComplete">true</bool>
+  <bool name="#03704E56">true</bool>
+  <string16 name="modelName">name</string16>
+  <float name="soundPriority">1</float>
+  <transforms name="modelWindowTransforms">
+    <transform flags="0x06000300" pos="4.2159,4.118505,0.979502" vx="0.990849,9.257509E-08,0.8884867" vy="0.8496796,0.2419788,-0.4684986" vz="-0.5272994,0.3899199,-0.7549291" />
+    <transform flags="0x06000300" pos="5.894877,3.065591,0.984318" vx="0.990849,3.458939E-07,0.8884853" vy="0.8496811,0.2419789,-0.4684956" vz="-0.5272968,0.3899231,-0.7549291" />
+    <transform flags="0x06000300" pos="7.329784,1.157339,1.084596" vx="0.990849,-1.008988E-07,0.8912368" vy="0.4698928,0.4003489,-0.7867157" vz="-0.8827235,0.2131143,-0.4187858" />
+    <transform flags="0x06000300" pos="8.24798,-1.644375,1.085438" vx="0.990849,0.03939081,0.8884877" vy="0.2383453,0.4359997,-0.8678109" vz="-0.9703813,0.1431569,-0.1945925" />
+    <transform flags="0x06000300" pos="8.138803,-4.003372,1.065304" vx="0.990849,-0.03558748,0.8884883" vy="-0.3066586,0.4260128,-0.8511602" vz="-0.9511541,-0.1705923,0.2573018" />
+    <transform flags="0x06000300" pos="2.144853,-6.382428,3.25838" vx="0.986028,-2.605231E-07,0.940294" vy="-0.8814954,0.1607169,-0.444" vz="-0.4721927,-0.3000289,0.8288647" />
+    <transform flags="0x06000300" pos="5.031463,-2.736952,3.323756" vx="0.91478,3.065831E-07,0.9501638" vy="0.1710727,0.3071552,-0.9361569" vz="-0.9852584,0.05333237,-0.162547" />
+    <transform flags="0x06000300" pos="2.20256,1.332848,3.2901" vx="0.91478,1.269065E-07,0.940293" vy="0.8496827,0.1794731,-0.4958111" vz="-0.5272943,0.2892033,-0.7989507" />
+    <transform flags="0x06000300" pos="-0.737113,0.955883,3.347009" vx="0.91478,1.721743E-07,0.946748" vy="0.8827232,-0.1512943,0.4448706" vz="0.4698934,0.2842152,-0.8357164" />
+    <transform flags="0x06000300" pos="-2.50334,-4.412044,3.22345" vx="0.91478,9.725234E-08,0.9419888" vy="-0.4698932,-0.2962811,0.8315154" vz="0.8827233,-0.1577171,0.4426341" />
+    <transform flags="0x06000300" pos="1.099444,-2.494201,4.6246" vx="2.25,2.838759E-07,1" vy="-0.4698932,-1.4371E-07,0.8827233" vz="0.8827233,-3.980911E-07,0.4698932" />
+    <transform flags="0x06000300" pos="-1.260389,6.433975,6.499633" vx="0.628718,-7.688065E-09,0.05091598" vy="3.139165E-07,0.9987029,-0.05091598" vz="-1,3.131179E-07,-2.366146E-08" />
+    <transform flags="0x06000300" pos="-3.102206,4.815088,6.978494" vx="0.628718,1.110156E-08,0.06306811" vy="-0.9950983,-0.09869381,0.00623686" vz="0.09889068,-0.9931173,0.06275897" />
+    <transform flags="0x06000300" pos="-2.121521,5.111459,8.137549" vx="0.628718,-7.135355E-08,0.1212817" vy="-0.9519666,0.3039416,-0.03713676" vz="-0.3062019,-0.9449393,0.1154561" />
+    <transform flags="0x06000300" pos="-1.928707,7.270314,9.269917" vx="0.628718,-3.168395E-07,0.2961086" vy="0.6447837,0.7300866,-0.2263349" vz="-0.764365,0.6158679,-0.1909263" />
+    <transform flags="0x06000300" pos="-3.058288,5.165043,9.338026" vx="0.628718,1.800369E-08,0.3124689" vy="-0.9958093,-0.08687539,0.02857677" vz="0.09145471,-0.9459471,0.3111594" />
+    <transform flags="0x06000300" pos="-3.070652,7.923794,8.137597" vx="0.628718,1.060281E-08,0.1212817" vy="0.9992831,0.03757849,-0.004591487" vz="-0.03785795,0.9919066,-0.1211948" />
+    <transform flags="0x06000300" pos="-2.629105,7.99514,6.500469" vx="0.628718,1.172783E-08,0.05957869" vy="0.985312,0.1704607,-0.01017391" vz="-0.170764,0.9835617,-0.0587036" />
+    <transform flags="0x06000300" pos="-4.387041,6.680285,6.980526" vx="0.628718,-1.367185E-08,0.07797875" vy="0.2106329,-0.9745886,0.07622932" vz="0.9775652,0.2099915,-0.01642487" />
+    <transform flags="0x06000300" pos="-4.283605,6.240582,8.137698" vx="0.628718,-9.370543E-08,0.1212797" vy="-0.2158992,-0.9692081,0.1184194" vz="0.9764156,-0.2143055,0.02618428" />
+    <transform flags="0x06000300" pos="-3.9459,6.91923,9.343935" vx="0.628718,-4.285253E-07,0.3821641" vy="0.4610883,-0.8199991,0.3391151" vz="0.8873543,0.4260893,-0.176211" />
+  </transforms>
+  <transforms name="modelDoorTransforms">
+    <transform flags="0x06000300" pos="3.704131,-7.240705,1.623309" vx="0.677686,2.980231E-08,-2.6054E-15" vy="-0.8827233,0.4698932,2.630719E-08" vz="-0.4698932,-0.8827233,1.40039E-08" />
+  </transforms>
+  <keys name="modelStaticEffectKeys">
+    <key instanceid="#0DCC6CA6" typeid="prop" />
+  </keys>
+  <vector3s name="modelAimPoints">
+    <vector3>
+      <x>1.099444</x>
+      <y>-2.494201</y>
+      <z>2.178519</z>
+    </vector3>
+    <vector3>
+      <x>-2.834123</x>
+      <y>6.433975</y>
+      <z>1.293802</z>
+    </vector3>
+  </vector3s>
+  <uint32 name="modelLocomotionHint">0</uint32>
+  <int32s name="modelMeshAnimSharing">
+    <int32>0</int32>
+    <int32>0</int32>
+    <int32>-1</int32>
+    <int32>-1</int32>
+    <int32>0</int32>
+    <int32>0</int32>
+  </int32s>
+  <bool name="modelPrebakedAssembledContent">true</bool>
+  <int32 name="#07FF150B">0</int32>
+  <int32 name="#098E3BE5">140</int32>
+  <int32 name="#AFB4CDA4">8</int32>
+</properties>

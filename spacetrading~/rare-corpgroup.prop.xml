@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <float name="spaceTradingBaseCost">4500000</float>
+  <key name="spaceTradingType" instanceid="group" />
+  <texts name="spaceTradingRareGroup">
+    <text tableid="SpaceGame_Commodities" instanceid="#FA738126">Blocks of Chance</text>
+  </texts>
+  <int32 name="spaceTradingRareGroupID">22</int32>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="SpaceGame_Commodities" instanceid="#B1265993">~blank text~</text>
+  </texts>
+  <float name="spaceTradingCostMultiplierBard">2</float>
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_cargopas_relics" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_rare-corpgroup" instanceid="#00000001">Abducted Corporations</text>
+  </texts>
+</properties>

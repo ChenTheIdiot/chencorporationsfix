@@ -1,0 +1,1616 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="testmodels~" instanceid="DefaultTemplate" typeid="prop" />
+  <bboxes name="modelBoundingBox">
+    <bbox>
+      <min>-1, -1, 0</min>
+      <max>1, 1, 1.2</max>
+    </bbox>
+  </bboxes>
+  <key name="modelMeshLOD0" groupid="building_editorModel~" instanceid="#074221D8" typeid="gmdl" />
+  <key name="modelMeshLOD1" groupid="buildingModels_LOD1~" instanceid="#074221D8" typeid="gmdl" />
+  <key name="modelMeshLOD2" groupid="buildingModels_LOD2~" instanceid="#074221D8" typeid="gmdl" />
+  <key name="modelMeshLOD3" groupid="buildingModels_LOD3~" instanceid="#074221D8" typeid="gmdl" />
+  <vector3 name="modelOffset">
+    <x>0</x>
+    <y>0</y>
+    <z>0</z>
+  </vector3>
+  <float name="modelScale">0.001</float>
+  <keys name="modelEffect">
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="#7AF31BD0" />
+    <key instanceid="SG_ufo_heatray_hit_ground" />
+    <key instanceid="SG_antimatter_explosion_center" />
+    <key instanceid="SG_antimatter_explosion_center" />
+  </keys>
+  <transforms name="modelEffectTransforms">
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="40,0,0" vy="40,0,0" vz="0,40,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="80,0,0" vy="80,0,0" vz="0,80,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="120,0,0" vy="120,0,0" vz="0,120,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="160,0,0" vy="160,0,0" vz="0,160,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="200,0,0" vy="200,0,0" vz="0,200,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="240,0,0" vy="240,0,0" vz="0,240,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="300,0,0" vy="300,0,0" vz="0,300,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,120" vx="400,0,0" vy="400,0,0" vz="0,400,0" />
+    <transform flags="0x04000100" pos="0,0,50" vx="10,0,0" vy="10,0,0" vz="0,10,0" />
+    <transform flags="0x04000100" pos="0,0,-500" vx="1,0,0" vy="1,0,0" vz="0,1,0" />
+    <transform flags="0x04000100" pos="0,0,-500" vx="2,0,0" vy="2,0,0" vz="0,2,0" />
+  </transforms>
+  <float name="modelEffectRange">10000</float>
+  <floats name="modelLODDistances">
+    <float>400</float>
+    <float>1200</float>
+    <float>2000</float>
+  </floats>
+  <vector3 name="modelLevelParams">
+    <x>100</x>
+    <y>0</y>
+    <z>1</z>
+  </vector3>
+</properties>

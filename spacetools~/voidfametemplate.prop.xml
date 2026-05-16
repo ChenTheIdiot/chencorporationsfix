@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Fame Indicator</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_voidfametemplate" instanceid="#00000003">~blank text~</text>
+  </texts>
+  <bool name="spaceToolHide">true</bool>
+  <texts name="spaceToolLockedDescription">
+    <text tableid="auto_spacetools~_voidfametemplate" instanceid="#00000001">~blank text~</text>
+  </texts>
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="info_fillbar" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_voidfametemplate" instanceid="#00000002">Void Info</text>
+  </texts>
+</properties>

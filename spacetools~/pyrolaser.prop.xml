@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Laser</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <bool name="toolBeamPassThrough">false</bool>
+  <bool name="toolIsHoming">true</bool>
+  <bool name="toolInterruptedByDamage">true</bool>
+  <float name="spaceToolDetectableRange">15</float>
+  <float name="toolRelationshipDelta">-0.02</float>
+  <bool name="spaceToolDisableOnHomeworld">false</bool>
+  <bool name="spaceToolDisableOnSaveGames">true</bool>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_pyrolaser" instanceid="#00000002">A precision tool that cuts through anything</text>
+  </texts>
+  <float name="toolProjectileMaxAltitude">600</float>
+  <float name="spaceToolEnergyCost">0.25</float>
+  <bool name="spaceToolHide">true</bool>
+  <float name="toolProjectileMinAltitude">100</float>
+  <int32s name="toolTargetFlags">
+    <int32>767988009</int32>
+    <int32>-1589986145</int32>
+    <int32>1198168263</int32>
+    <int32>2025709351</int32>
+    <int32>-1620200685</int32>
+    <int32>-406180464</int32>
+    <int32>-955205911</int32>
+    <int32>-1685158353</int32>
+    <int32>1274083930</int32>
+  </int32s>
+  <texts name="toolTargetFlagsFailMessage">
+    <text tableid="spacegame_tools" instanceid="#7DF2ECCF">You must choose a valid target to use this tool.</text>
+  </texts>
+  <bool name="spaceToolShowCollectedOrUnlockedText">false</bool>
+  <key name="#0F84586E" instanceid="SG_ufo_heatray_hit_ground" />
+  <int32 name="spaceToolUseCost">0</int32>
+  <key name="spaceToolContext" instanceid="planet" />
+  <key name="toolBeamEffectID" instanceid="#EC618B7A" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_combat_dumbbomb1" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_pyrolaser" instanceid="#00000001">PyroLaser</text>
+  </texts>
+  <float name="spaceToolMaxRange">250</float>
+  <key name="toolHitGroundEffectID" instanceid="SG_ufo_heatray_hit_ground" />
+  <key name="toolHitWaterEffectID" instanceid="#16C50CBC" />
+  <key name="toolHitCombatantEffectID" instanceid="SG_ufo_heatray_hit_ground" />
+  <bool name="toolHitOrientsToTerrain">true</bool>
+  <float name="spaceToolMinDamage">80</float>
+  <float name="spaceToolMaxDamage">80</float>
+  <key name="spaceToolType" instanceid="weapon" />
+  <float name="spaceToolAutoFireRate">0.1</float>
+  <float name="spaceToolDamageArea">20</float>
+  <key name="spaceToolPanelKey" instanceid="CombatAbilityPanel" />
+  <key name="spaceToolStrategy" instanceid="DefaultBeam" />
+  <int32 name="spaceToolBuyCost">500</int32>
+</properties>

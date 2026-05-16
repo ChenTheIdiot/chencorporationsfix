@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="void_22" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_22" instanceid="#00000001">Void engineers are still working on a teleportation device. Research seems to be going well, though there have been a few minor setbacks.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_21" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+  </keys>
+</properties>

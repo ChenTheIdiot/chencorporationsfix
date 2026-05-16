@@ -1,0 +1,3 @@
+# This file generated from spacetrading~/toolmgnc_16b.prop.xml by SporeMaster.
+0x00000001 MGNC: loot national armory
+0x00000002 This will cause an MGNC spy to loot the national armory of the ~player_species~. Beware, though, as the armory is very heavily guarded.

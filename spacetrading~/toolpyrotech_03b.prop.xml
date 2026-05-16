@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrolaser" typeid="prop" />
+  <float name="spaceTradingBaseCost">400000</float>
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_03" typeid="prop" />
+  <key name="spaceTradingRequires" instanceid="pyrotech_02" typeid="prop" />
+  <float name="spaceTradingChanceWarrior">100</float>
+  <float name="spaceTradingChanceTrader">0</float>
+  <float name="spaceTradingChanceScientist">0</float>
+  <float name="spaceTradingChanceShaman">0</float>
+  <float name="spaceTradingChanceBard">0</float>
+  <float name="spaceTradingChanceZealot">0</float>
+  <float name="spaceTradingChanceDiplomat">0</float>
+  <float name="spaceTradingChanceEcologist">0</float>
+  <float name="spaceTradingChanceGrob">0</float>
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="pyrolaser" typeid="prop" />
+  </keys>
+  <float name="spaceTradingChancePlayerWarrior">0</float>
+  <float name="spaceTradingChancePlayerTrader">0</float>
+  <float name="spaceTradingChancePlayerScientist">0</float>
+  <float name="spaceTradingChancePlayerShaman">0</float>
+  <float name="spaceTradingChancePlayerBard">0</float>
+  <float name="spaceTradingChancePlayerZealot">0</float>
+  <float name="spaceTradingChancePlayerDiplomat">0</float>
+  <float name="spaceTradingChancePlayerEcologist">0</float>
+  <float name="spaceTradingChancePlayerWanderer">0</float>
+</properties>

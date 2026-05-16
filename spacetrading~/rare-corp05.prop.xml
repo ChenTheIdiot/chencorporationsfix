@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <float name="spaceTradingAbundance">1</float>
+  <float name="spaceTradingBaseCost">100000</float>
+  <float name="spaceTradingChance">0.01</float>
+  <key name="spaceTradingType" instanceid="rare" />
+  <texts name="spaceTradingRareGroup">
+    <text tableid="auto_spacetrading~_rare-corp05" instanceid="#00000003">Rival Corporations</text>
+  </texts>
+  <int32 name="spaceTradingRareCount">10</int32>
+  <int32 name="spaceTradingRareGroupID">22</int32>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_rare-corp05" instanceid="#00000002">A corporation that deals with planetary protection tools and was responsible for the very first Uber Turret.</text>
+  </texts>
+  <key name="inventoryItemExtraEffect" instanceid="#0BBD41EE" />
+  <key name="spaceToolThumbnailID" groupid="ufotools~" instanceid="secuspore" typeid="png" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_cargopas_relics" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_rare-corp05" instanceid="#00000001">SecuSpore</text>
+  </texts>
+  <float name="inventoryItemArtifactPlumpScale">1</float>
+  <float name="#8B275B8D">5</float>
+  <float name="inventoryItemArtifactNormalScale">1</float>
+  <key name="inventoryItemArtifactModel" instanceid="secuspore" />
+</properties>

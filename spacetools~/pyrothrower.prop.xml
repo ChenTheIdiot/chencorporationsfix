@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Defense Missile</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <float name="toolProjectileSpeed">270</float>
+  <key name="toolProjectileEffectID" instanceid="#0E68D0EF" />
+  <float name="toolProjectileExplosionExpansionRate">500</float>
+  <float name="toolProjectileTimeOut">0.6</float>
+  <bool name="toolIsHoming">true</bool>
+  <bool name="spaceToolDisableOnHomeworld">false</bool>
+  <bool name="spaceToolDisableOnSaveGames">true</bool>
+  <float name="toolProjectileEccentricity">0.25</float>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetools~_pyrothrower" instanceid="#00000002">A flamethrower manufactured by PyroTech Industries.</text>
+  </texts>
+  <float name="toolProjectileTurnRate">0.1</float>
+  <float name="spaceToolEnergyCost">0.5</float>
+  <texts name="spaceToolLockedDescription">
+    <text tableid="spacegame_tools" instanceid="#A0BB7099">Requires ~commodity_requirements~</text>
+  </texts>
+  <int32s name="toolTargetFlags">
+    <int32>767988009</int32>
+    <int32>-1589986145</int32>
+    <int32>1198168263</int32>
+    <int32>2025709351</int32>
+    <int32>-1620200685</int32>
+    <int32>-406180464</int32>
+    <int32>-955205911</int32>
+    <int32>-1685158353</int32>
+    <int32>1274083930</int32>
+    <int32>1050421051</int32>
+  </int32s>
+  <texts name="toolTargetFlagsFailMessage">
+    <text tableid="spacegame_tools" instanceid="#B5F45E41">Targeting capability of this weapon is limited to spaceships, turrets and vehicles.</text>
+  </texts>
+  <bool name="toolCanPlayerLockOn">true</bool>
+  <bool name="spaceToolShowCollectedOrUnlockedText">false</bool>
+  <int32 name="spaceToolUseCost">0</int32>
+  <key name="spaceToolContext" instanceid="planet" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_combat_dumbbomb1" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_pyrothrower" instanceid="#00000001">PyroThrower</text>
+  </texts>
+  <float name="spaceToolMinRange">10</float>
+  <float name="spaceToolMaxRange">2000</float>
+  <key name="toolHitCombatantEffectID" instanceid="SG_pulse_lvl_2_weapon_explosion" />
+  <bool name="toolHitOrientsToTerrain">false</bool>
+  <float name="spaceToolMinDamage">50</float>
+  <float name="spaceToolMaxDamage">50</float>
+  <float name="spaceToolRechargeRate">10</float>
+  <key name="spaceToolType" instanceid="weapon" />
+  <float name="spaceToolAutoFireRate">0.2</float>
+  <float name="spaceToolDamageArea">70</float>
+  <key name="spaceToolPanelKey" instanceid="CombatAbilityPanel" />
+  <key name="spaceToolStrategy" instanceid="DefaultProjectile" />
+  <int32 name="spaceToolBuyCost">0</int32>
+</properties>

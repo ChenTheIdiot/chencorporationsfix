@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <keys name="feedListCategories">
+    <key instanceid="SpaceTools_category" />
+    <key instanceid="corporationscategory" />
+  </keys>
+</properties>

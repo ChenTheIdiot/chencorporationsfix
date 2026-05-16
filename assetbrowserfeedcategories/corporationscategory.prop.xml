@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="assetbrowserfeedcategories" instanceid="template" typeid="prop" />
+  <keys name="feedListItems">
+    <key instanceid="pyrotech" />
+    <key instanceid="void" />
+  </keys>
+  <texts name="feedListCategoryName">
+    <text tableid="auto_assetbrowserfeedcategories_corporationscategory" instanceid="#00000001">Corporations</text>
+  </texts>
+</properties>

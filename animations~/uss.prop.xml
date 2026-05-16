@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="testmodels~" instanceid="DefaultTemplate" typeid="prop" />
+  <bboxes name="modelBoundingBox">
+    <bbox>
+      <min>-1, -1, 0</min>
+      <max>1, 1, 1.2</max>
+    </bbox>
+  </bboxes>
+  <key name="modelMeshLOD0" groupid="building_editorModel~" instanceid="#07B27E5C" typeid="gmdl" />
+  <vector3 name="modelOffset">
+    <x>0</x>
+    <y>0</y>
+    <z>0</z>
+  </vector3>
+  <float name="modelScale">2</float>
+  <floats name="modelLODDistances">
+    <float>2000</float>
+  </floats>
+  <vector3 name="modelLevelParams">
+    <x>100</x>
+    <y>0</y>
+    <z>1</z>
+  </vector3>
+</properties>

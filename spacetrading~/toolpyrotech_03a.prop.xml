@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_03" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_03a" instanceid="#00000001">PyroTech has recently licensed warrior empires to sell the PyroLaser. However, reports of the weapon being sold far below the recommended retail price have angered the sales department. Lawyers are expected to take action within a month.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_02" typeid="prop" />
+</properties>

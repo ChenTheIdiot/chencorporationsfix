@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_05" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_05" instanceid="#00000001">Research efforts have paid off! The profits from the PyroDuster are expected to soar even higher than the PyroLaser. Perhaps this is time to buy out a competing corporation?</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_04" typeid="prop" />
+</properties>

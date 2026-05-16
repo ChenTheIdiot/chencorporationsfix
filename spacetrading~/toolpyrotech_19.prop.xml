@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_19" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_19" instanceid="#00000001">How many PyroTech employees does it take to change a lightbulb? Answer: one.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_18" typeid="prop" />
+</properties>

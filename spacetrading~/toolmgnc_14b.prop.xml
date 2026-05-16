@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">20000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_14b" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_14b" instanceid="#00000001">The public are relying on MGNC to bring them the latest updates on a catastophic power failure that struck the city of Koojik.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_13b" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_shop2" typeid="prop" />
+    <key instanceid="mgnc_15req" typeid="prop" />
+  </keys>
+</properties>

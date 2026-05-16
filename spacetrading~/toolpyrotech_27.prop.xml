@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_27" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_27" instanceid="#00000001">All traces of the Djevli Outpost have vanished. Galacitc Authorities are unable to explain what happened other than seeing the entire moon explode into flames.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_26" typeid="prop" />
+</properties>

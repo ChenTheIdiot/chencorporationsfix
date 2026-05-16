@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_11" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_11" instanceid="#00000001">Buying out CRYogen has revealed some interesting technology. Engineers are desperate to adapt this into something very explosive.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="rival_cryogen" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placepyrotech_factory" typeid="prop" />
+  </keys>
+</properties>

@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <string16 name="description">Defense Missile</string16>
+  <key name="parent" groupid="spacetools~" instanceid="tooltemplate" typeid="prop" />
+  <float name="toolProjectileSpeed">20</float>
+  <float name="toolProjectileExplosionExpansionRate">500</float>
+  <float name="toolProjectileTimeOut">15</float>
+  <bool name="toolIsHoming">false</bool>
+  <key name="toolTargetEffectID" instanceid="#6C8DD9CA" />
+  <bool name="spaceToolDisableOnHomeworld">false</bool>
+  <bool name="spaceToolDisableOnSaveGames">true</bool>
+  <float name="toolProjectileEccentricity">10</float>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="spacegame_tools" instanceid="#E0AE0C98">Fires a small homing Proton Missile at its target.  Effective against enemy spaceships.</text>
+  </texts>
+  <float name="toolProjectileTurnRate">100</float>
+  <float name="spaceToolEnergyCost">0.5</float>
+  <bool name="spaceToolHide">true</bool>
+  <texts name="spaceToolLockedDescription">
+    <text tableid="spacegame_tools" instanceid="#A0BB7099">Requires ~commodity_requirements~</text>
+  </texts>
+  <int32s name="toolTargetFlags">
+    <int32>767988009</int32>
+    <int32>-1589986145</int32>
+    <int32>1198168263</int32>
+    <int32>2025709351</int32>
+    <int32>-1620200685</int32>
+    <int32>-406180464</int32>
+    <int32>-955205911</int32>
+    <int32>-1685158353</int32>
+    <int32>1274083930</int32>
+  </int32s>
+  <texts name="toolTargetFlagsFailMessage">
+    <text tableid="spacegame_tools" instanceid="#B5F45E41">Targeting capability of this weapon is limited to spaceships, turrets and vehicles.</text>
+  </texts>
+  <bool name="toolCanPlayerLockOn">false</bool>
+  <bool name="spaceToolShowCollectedOrUnlockedText">false</bool>
+  <int32 name="spaceToolUseCost">0</int32>
+  <key name="spaceToolContext" instanceid="planet" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_combat_protonmissile" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetools~_suicideomatic" instanceid="#00000001">PyroBomb</text>
+  </texts>
+  <float name="spaceToolMinRange">10</float>
+  <float name="spaceToolMaxRange">20000</float>
+  <key name="toolHitGroundEffectID" instanceid="SG_antimatter_explosion_center" />
+  <key name="toolHitWaterEffectID" instanceid="SG_antimatter_explosion_center" />
+  <key name="toolHitCombatantEffectID" instanceid="SG_antimatter_explosion_center" />
+  <bool name="toolHitOrientsToTerrain">false</bool>
+  <float name="spaceToolMinDamage">1000</float>
+  <float name="spaceToolMaxDamage">1000</float>
+  <float name="spaceToolRechargeRate">6</float>
+  <key name="spaceToolType" instanceid="weapon" />
+  <float name="spaceToolAutoFireRate">6</float>
+  <float name="spaceToolDamageArea">160</float>
+  <key name="spaceToolPanelKey" instanceid="CombatAbilityPanel" />
+  <key name="spaceToolStrategy" instanceid="DefaultProjectile" />
+  <int32 name="spaceToolBuyCost">0</int32>
+</properties>

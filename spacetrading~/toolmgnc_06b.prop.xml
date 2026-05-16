@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">80000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_06" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_06b" instanceid="#00000002">Buying this causes MGNC to create a fake story about the CEO of Newsicorp having an intimate love affair with a sheep</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_06req" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_shop1" typeid="prop" />
+  </keys>
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_06b" instanceid="#00000001">Invent Story about Newsicorp CEO</text>
+  </texts>
+</properties>

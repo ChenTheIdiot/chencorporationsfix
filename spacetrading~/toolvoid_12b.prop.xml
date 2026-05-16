@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolvoid_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">100000</float>
+  <key name="spaceTradingExchangeFor" instanceid="void_12" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolvoid_12b" instanceid="#00000001">A gang of bored employees are using the wormhole teleportation technology to create elaborate practical jokes. Though management is not too happy about this, it has raised morale considerably at the company, reducing maintenance costs.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="void_11" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placevoid_shop" typeid="prop" />
+  </keys>
+  <float name="spaceTradingChancePlayerWarrior">0</float>
+  <float name="spaceTradingChancePlayerTrader">0</float>
+  <float name="spaceTradingChancePlayerScientist">0</float>
+  <float name="spaceTradingChancePlayerShaman">0</float>
+  <float name="spaceTradingChancePlayerBard">100</float>
+  <float name="spaceTradingChancePlayerZealot">0</float>
+  <float name="spaceTradingChancePlayerDiplomat">0</float>
+  <float name="spaceTradingChancePlayerEcologist">0</float>
+  <float name="spaceTradingChancePlayerWanderer">0</float>
+</properties>

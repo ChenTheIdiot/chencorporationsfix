@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolpyrotech_01" typeid="prop" />
+  <key name="spaceTradingExchangeFor" instanceid="pyrotech_30" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolpyrotech_30" instanceid="#00000001">The company is at the pinnacle of success, but there are still many more customers to be served. The company stands as one of the most influential corporations of all time and will remain so in the years to come.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="pyrotech_29" typeid="prop" />
+</properties>

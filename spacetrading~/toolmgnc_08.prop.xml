@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <key name="parent" groupid="spacetrading~" instanceid="toolmgnc_01" typeid="prop" />
+  <float name="spaceTradingBaseCost">220000</float>
+  <key name="spaceTradingExchangeFor" instanceid="mgnc_08" typeid="prop" />
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_toolmgnc_08" instanceid="#00000001">Mayn customers are critisizing MGNC for presenting too much news from ~player_homeword~ and neglecting other planets.</text>
+  </texts>
+  <key name="spaceTradingRequires" instanceid="mgnc_07" typeid="prop" />
+  <keys name="spaceTradingBonusTool">
+    <key instanceid="placemgnc_shop1" typeid="prop" />
+  </keys>
+</properties>

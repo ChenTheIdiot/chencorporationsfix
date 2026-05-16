@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <float name="spaceTradingAbundance">1</float>
+  <float name="spaceTradingBaseCost">150000</float>
+  <float name="spaceTradingChance">0.01</float>
+  <key name="spaceTradingType" instanceid="rare" />
+  <texts name="spaceTradingRareGroup">
+    <text tableid="auto_spacetrading~_rare-corp09" instanceid="#00000003">Rival Corporations</text>
+  </texts>
+  <int32 name="spaceTradingRareCount">10</int32>
+  <int32 name="spaceTradingRareGroupID">22</int32>
+  <texts name="spaceToolDetailDescription">
+    <text tableid="auto_spacetrading~_rare-corp09" instanceid="#00000002" />
+  </texts>
+  <key name="inventoryItemExtraEffect" instanceid="#0BBD41EE" />
+  <float name="spaceTradingCostMultiplierWarrior">2</float>
+  <key name="spaceToolThumbnailID" groupid="ufotools~" instanceid="uss" typeid="png" />
+  <key name="spaceToolImageID" groupid="ufotools~" instanceid="spg_cargopas_relics" typeid="png" />
+  <texts name="spaceToolDescription">
+    <text tableid="auto_spacetrading~_rare-corp09" instanceid="#00000001">USS</text>
+  </texts>
+  <float name="inventoryItemArtifactPlumpScale">1</float>
+  <float name="inventoryItemArtifactNormalScale">1</float>
+  <key name="inventoryItemArtifactModel" instanceid="uss" />
+</properties>
